@@ -19,15 +19,23 @@ The plugin is content only. It runs no code.
 
 ## Install
 
-1. Clone this repository.
-2. Load the folder into Orca:
+1. Install the plugin:
 
    ```
-   orca plugin dev load /path/to/orca-breeze-theme
+   orca plugin install Anettwax/orca-breeze-theme
    ```
 
-3. In the Orca settings, select the app theme with your Plasma accent, for example **Breeze Dark (Purple)**.
-4. Select **Breeze Dark** or **Breeze Light** as the terminal theme.
+   Orca installs the newest version tag.
+   To get a later version, run `orca plugin update --all`.
+
+2. In the Orca settings, select the app theme with your Plasma accent, for example **Breeze Dark (Purple)**.
+3. Select **Breeze Dark** or **Breeze Light** as the terminal theme.
+
+To work on the themes, clone this repository and load the folder as a development plugin:
+
+```
+orca plugin dev load /path/to/orca-breeze-theme
+```
 
 ## Change the colors
 
