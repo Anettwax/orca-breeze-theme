@@ -3,9 +3,9 @@
   "id": "orca-breeze-theme",
   "publisher": "anettwax",
   "name": "Breeze for Orca",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "execution": "data",
-  "description": "KDE Plasma Breeze Dark and Breeze Light app themes with matching code and terminal colors.",
+  "description": "KDE Plasma Breeze Dark and Breeze Light app themes in every Plasma accent color, with matching code and Konsole terminal colors.",
   "license": "MIT",
   "repository": "https://github.com/Anettwax/orca-breeze-theme",
   "engines": {
@@ -14,14 +14,104 @@
   "contributes": {
     "themes": [
       {
+        "id": "breeze-dark-pink",
+        "title": "Breeze Dark (Pink)",
+        "path": "themes/breeze-dark-pink.json"
+      },
+      {
+        "id": "breeze-dark-red",
+        "title": "Breeze Dark (Red)",
+        "path": "themes/breeze-dark-red.json"
+      },
+      {
+        "id": "breeze-dark-orange",
+        "title": "Breeze Dark (Orange)",
+        "path": "themes/breeze-dark-orange.json"
+      },
+      {
+        "id": "breeze-dark-yellow",
+        "title": "Breeze Dark (Yellow)",
+        "path": "themes/breeze-dark-yellow.json"
+      },
+      {
+        "id": "breeze-dark-green",
+        "title": "Breeze Dark (Green)",
+        "path": "themes/breeze-dark-green.json"
+      },
+      {
+        "id": "breeze-dark-teal",
+        "title": "Breeze Dark (Teal)",
+        "path": "themes/breeze-dark-teal.json"
+      },
+      {
         "id": "breeze-dark",
         "title": "Breeze Dark",
         "path": "themes/breeze-dark.json"
       },
       {
+        "id": "breeze-dark-violet",
+        "title": "Breeze Dark (Violet)",
+        "path": "themes/breeze-dark-violet.json"
+      },
+      {
+        "id": "breeze-dark-purple",
+        "title": "Breeze Dark (Purple)",
+        "path": "themes/breeze-dark-purple.json"
+      },
+      {
+        "id": "breeze-dark-gray",
+        "title": "Breeze Dark (Gray)",
+        "path": "themes/breeze-dark-gray.json"
+      },
+      {
+        "id": "breeze-light-pink",
+        "title": "Breeze Light (Pink)",
+        "path": "themes/breeze-light-pink.json"
+      },
+      {
+        "id": "breeze-light-red",
+        "title": "Breeze Light (Red)",
+        "path": "themes/breeze-light-red.json"
+      },
+      {
+        "id": "breeze-light-orange",
+        "title": "Breeze Light (Orange)",
+        "path": "themes/breeze-light-orange.json"
+      },
+      {
+        "id": "breeze-light-yellow",
+        "title": "Breeze Light (Yellow)",
+        "path": "themes/breeze-light-yellow.json"
+      },
+      {
+        "id": "breeze-light-green",
+        "title": "Breeze Light (Green)",
+        "path": "themes/breeze-light-green.json"
+      },
+      {
+        "id": "breeze-light-teal",
+        "title": "Breeze Light (Teal)",
+        "path": "themes/breeze-light-teal.json"
+      },
+      {
         "id": "breeze-light",
         "title": "Breeze Light",
         "path": "themes/breeze-light.json"
+      },
+      {
+        "id": "breeze-light-violet",
+        "title": "Breeze Light (Violet)",
+        "path": "themes/breeze-light-violet.json"
+      },
+      {
+        "id": "breeze-light-purple",
+        "title": "Breeze Light (Purple)",
+        "path": "themes/breeze-light-purple.json"
+      },
+      {
+        "id": "breeze-light-gray",
+        "title": "Breeze Light (Gray)",
+        "path": "themes/breeze-light-gray.json"
       }
     ],
     "terminalThemes": [
